@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="An interactive walkthrough of ClubPilot, a shift dashboard for gaming clubs. Try a simulated inspection with no login or hardware."
+    />
+    <title>ClubPilot • Shift console</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <img width="35" height="35" src="mark.svg" alt="" />ClubPilot
+        </div>
+        <span id="badge">DEMO</span>
+        <div class="spacer"></div>
+        <button id="lang">RU</button><button id="reset"></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <div class="eyebrow" id="kicker"></div>
+          <h1 id="title"></h1>
+          <p id="lead"></p>
+        </div>
+        <button id="scan" class="accent"></button>
+      </div>
+      <div class="layout">
+        <section class="room">
+          <div class="sectionhead">
+            <h2 id="floor"></h2>
+            <span id="count"></span>
+          </div>
+          <div class="plan">
+            <div class="rowname" id="zone1"></div>
+            <div class="desks" id="a"></div>
+            <div class="aisle">
+              <span>↓</span><i></i><small id="aisle"></small><i></i
+              ><span>↓</span>
+            </div>
+            <div class="desks" id="b"></div>
+            <div class="rowname" id="zone2"></div>
+          </div>
+          <div id="legend"></div>
+        </section>
+        <section class="inspector">
+          <div class="sectionhead">
+            <h2 id="selected"></h2>
+            <span id="status"></span>
+          </div>
+          <div id="scene"></div>
+          <div class="content">
+            <h3 id="task"></h3>
+            <p id="reason"></p>
+            <div id="actions"></div>
+          </div>
+        </section>
+      </div>
+      <section class="history">
+        <div class="sectionhead">
+          <h2 id="logTitle"></h2>
+          <button id="filter"></button>
+        </div>
+        <div id="log"></div>
+      </section>
+      <footer>
+        <span id="disclaimer"></span
+        ><a href="https://github.com/Alfar-ABI" target="_blank" rel="noopener"
+          >Alfar-ABI ↗</a
+        >
+      </footer>
+      <div id="live" role="status" class="sr"></div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
